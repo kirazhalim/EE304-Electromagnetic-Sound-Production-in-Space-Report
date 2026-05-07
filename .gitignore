@@ -1,0 +1,9 @@
+# Publish only the final report and README by default.
+*
+
+!.gitignore
+!README.md
+!EE304_AbdulhalimKiraz_ProjectReport_Electromagnetic_Sound_Production_in_Space.pdf
+
+# macOS metadata
+.DS_Store
